@@ -1,6 +1,6 @@
 package com.estudo.projetofatura.domain.models.UserCase
 
-import com.estudo.projetofatura.Data.remote.Invoice
+import com.estudo.projetofatura.data.remote.Invoice
 import com.estudo.projetofatura.domain.models.Repository.ApiRepository
 
 // CASO DE USO DA API (CHAMA CUSTOMER CODE E O CPF)

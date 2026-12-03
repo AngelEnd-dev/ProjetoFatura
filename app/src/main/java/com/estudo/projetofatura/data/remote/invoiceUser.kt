@@ -1,4 +1,4 @@
-package com.estudo.projetofatura.Data.remote
+package com.estudo.projetofatura.data.remote
 
 import com.google.gson.annotations.SerializedName
 

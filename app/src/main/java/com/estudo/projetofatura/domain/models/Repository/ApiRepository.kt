@@ -1,6 +1,6 @@
 package com.estudo.projetofatura.domain.models.Repository
 
-import com.estudo.projetofatura.Data.remote.Invoice
+import com.estudo.projetofatura.data.remote.Invoice
 
 interface ApiRepository {
 

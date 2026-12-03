@@ -1,6 +1,6 @@
 package com.estudo.projetofatura.domain.models.UserCase
 
-import com.estudo.projetofatura.Data.remote.Invoice
+import com.estudo.projetofatura.data.remote.Invoice
 import com.estudo.projetofatura.Utils.faturasParaJson
 import com.estudo.projetofatura.domain.models.ApplyKey
 import com.estudo.projetofatura.domain.models.Repository.PreferencesRepository

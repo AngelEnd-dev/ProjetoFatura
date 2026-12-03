@@ -1,6 +1,6 @@
 package com.estudo.projetofatura.Utils
 
-import com.estudo.projetofatura.Data.remote.Invoice
+import com.estudo.projetofatura.data.remote.Invoice
 import com.google.gson.Gson
 import com.google.gson.reflect.TypeToken
 

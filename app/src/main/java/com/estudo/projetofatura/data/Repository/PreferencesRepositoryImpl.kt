@@ -1,7 +1,7 @@
-package com.estudo.projetofatura.Data.Repository
+package com.estudo.projetofatura.data.Repository
 
-import com.estudo.projetofatura.Data.DataStore.DataStoreManager
-import com.estudo.projetofatura.Data.Mapper.toPreferencesKey
+import com.estudo.projetofatura.data.dataStore.DataStoreManager
+import com.estudo.projetofatura.data.Mapper.toPreferencesKey
 import com.estudo.projetofatura.domain.models.ApplyKey
 import com.estudo.projetofatura.domain.models.Repository.PreferencesRepository
 import kotlinx.coroutines.flow.Flow

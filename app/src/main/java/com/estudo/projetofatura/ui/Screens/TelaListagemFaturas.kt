@@ -105,6 +105,7 @@ fun TelaListagem(
         }
     }
 }
+
 //@Preview(showBackground = true, showSystemUi = true)
 //@Composable
 //private fun ListaPreview() {

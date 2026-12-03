@@ -6,10 +6,10 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.lifecycle.ViewModelProvider
 import androidx.navigation.compose.rememberNavController
-import com.estudo.projetofatura.Data.DataStore.DataStoreManager
-import com.estudo.projetofatura.Data.Repository.ApiRepositoryImpl
-import com.estudo.projetofatura.Data.Repository.PreferencesRepositoryImpl
-import com.estudo.projetofatura.Data.remote.RetrofitClient
+import com.estudo.projetofatura.data.dataStore.DataStoreManager
+import com.estudo.projetofatura.data.Repository.ApiRepositoryImpl
+import com.estudo.projetofatura.data.Repository.PreferencesRepositoryImpl
+import com.estudo.projetofatura.data.remote.RetrofitClient
 import com.estudo.projetofatura.Navigation.ScreenConsulta.InvoiceViewModel
 import com.estudo.projetofatura.ViewModel.InvoiceViewModelFactory
 import com.estudo.projetofatura.domain.models.UserCase.ApiUserCase

@@ -1,6 +1,6 @@
 package com.estudo.projetofatura.ViewModel
 
-import com.estudo.projetofatura.Data.remote.Invoice
+import com.estudo.projetofatura.data.remote.Invoice
 
 //Definindo os estados de tela(UI state)
 sealed class InvoiceUIState {

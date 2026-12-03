@@ -1,4 +1,4 @@
-package com.estudo.projetofatura.Data.DataStore
+package com.estudo.projetofatura.data.dataStore
 
 import androidx.datastore.preferences.core.stringPreferencesKey
 

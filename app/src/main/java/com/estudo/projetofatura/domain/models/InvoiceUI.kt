@@ -1,6 +1,6 @@
 package com.estudo.projetofatura.domain.models
 
-import com.estudo.projetofatura.Data.remote.Invoice
+import com.estudo.projetofatura.data.remote.Invoice
 import com.estudo.projetofatura.Utils.formatarCpf
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter

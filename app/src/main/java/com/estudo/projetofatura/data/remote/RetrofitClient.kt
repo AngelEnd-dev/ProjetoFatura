@@ -1,4 +1,4 @@
-package com.estudo.projetofatura.Data.remote
+package com.estudo.projetofatura.data.remote
 
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor
@@ -9,7 +9,7 @@ import java.util.concurrent.TimeUnit
 //Configuração do retrofit
 object RetrofitClient {
 
-    private const val BASE_URL = "http://192.168.124.108:3000/"
+    private const val BASE_URL = "http://192.168.124.136:3000/"
 
     private val loggingInterceptor = HttpLoggingInterceptor().apply {
         level = HttpLoggingInterceptor.Level.BODY

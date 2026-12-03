@@ -1,7 +1,7 @@
-package com.estudo.projetofatura.Data.Mapper
+package com.estudo.projetofatura.data.Mapper
 
 import androidx.datastore.preferences.core.Preferences
-import com.estudo.projetofatura.Data.DataStore.PreferencesKey
+import com.estudo.projetofatura.data.dataStore.PreferencesKey
 import com.estudo.projetofatura.domain.models.ApplyKey
 
 internal fun ApplyKey.toPreferencesKey(): Preferences.Key<String>{

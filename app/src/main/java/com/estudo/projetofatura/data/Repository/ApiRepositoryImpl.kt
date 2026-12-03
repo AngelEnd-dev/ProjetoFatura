@@ -1,7 +1,7 @@
-package com.estudo.projetofatura.Data.Repository
+package com.estudo.projetofatura.data.Repository
 
-import com.estudo.projetofatura.Data.remote.ApiService
-import com.estudo.projetofatura.Data.remote.Invoice
+import com.estudo.projetofatura.data.remote.ApiService
+import com.estudo.projetofatura.data.remote.Invoice
 import com.estudo.projetofatura.domain.models.Repository.ApiRepository
 
 class ApiRepositoryImpl (
